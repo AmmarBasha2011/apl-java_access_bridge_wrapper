@@ -1,0 +1,20 @@
+{
+  "name": "java_access_bridge_wrapper",
+  "package": "java-access-bridge-wrapper",
+  "version": "1.0.0",
+  "title": "مكتبة java_access_bridge_wrapper — مكتبة JABWrapper للغة APL للغة APL",
+  "description": "مكتبة JABWrapper للغة APL. كلمات عربية للغة APL تلف حزمة JABWrapper.",
+  "entry": "java_access_bridge_wrapper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "java-access-bridge-wrapper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "java_access_bridge_wrapper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-java_access_bridge_wrapper"
+}
