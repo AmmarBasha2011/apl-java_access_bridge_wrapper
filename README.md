@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة java_access_bridge_wrapper للغة APL
 
 مكتبة JABWrapper للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `JABWrapper`.
